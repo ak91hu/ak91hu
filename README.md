@@ -20,11 +20,11 @@ Updated a few times a day from GitHub.
 | Days with activity in the past year | 57 |
 | Longest daily streak in the past year | 9 days |
 | Busiest day in the past year | 22 Dec 2026 with 143 contributions |
-| Pull requests opened in the past year | 58 |
-| Public repositories | 34 |
+| Pull requests opened in the past year | 57 |
+| Public repositories | 33 |
 | Stars and forks across those repositories | 3 stars and 6 forks |
 
-Last updated 26 Dec 2026 at 13:30 UTC.
+Last updated 26 Dec 2026 at 22:09 UTC.
 
 Activity follows GitHub's visible contribution calendar over the past 365 days. Repository totals leave out forks and this profile repo.
 <!-- github-stats:end -->
